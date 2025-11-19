@@ -43,7 +43,7 @@ function About() {
           </p>
           {/* resume button */}
           <a
-            href="https://drive.google.com/file/d/12PM4PIZTwGMN06iyOqdJXY69O0MMkuA9/view"
+            href="https://drive.google.com/file/d/1p9ugvk2DxSXkmIujGfCsmXvf_V-Jin1U/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
